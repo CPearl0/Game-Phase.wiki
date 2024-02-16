@@ -7,4 +7,7 @@ void removePhase(ServerPlayer player, String phase);
 
 // Make the player lose all phases
 void clearPhase(ServerPlayer player);
+
+// Test if a player has a certain phase
+boolean hasPhase(ServerPlayer player, String phase);
 ```
