@@ -1,6 +1,6 @@
 void addPhase(ServerPlayer player, String phase)  
-使玩家拥有阶段。  
+Give the player the phase.  
 void removePhase(ServerPlayer player, String phase)  
-使玩家失去阶段。  
+Make the player lose the phase.  
 void clearPhase(ServerPlayer player)  
-使玩家失去所有阶段。  
+Make the player lose all phases.  
